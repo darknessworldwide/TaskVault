@@ -1,0 +1,205 @@
+{
+  "settings": {
+    "title": "Настройки",
+    "theme": {
+      "title": "Тема приложения",
+      "darkMode": "Тёмная тема"
+    },
+    "notifications": {
+      "title": "Уведомления",
+      "enableDeadlines": "Включить уведомления о дедлайнах"
+    },
+    "language": {
+      "title": "Язык",
+      "select": "Выберите язык"
+    },
+    "dataClear": {
+      "title": "Очистка данных",
+      "button": "Очистить данные приложения",
+      "warning": "Это действие удалит все проекты и задачи. Вы уверены, что хотите продолжить?",
+      "modal": {
+        "title": "Подтверждение очистки данных",
+        "content": "Вы уверены, что хотите удалить все проекты и задачи? Это действие нельзя отменить.",
+        "confirm": "Очистить",
+        "cancel": "Отмена"
+      },
+      "success": "Данные приложения успешно очищены"
+    },
+    "dataManagement": {
+      "title": "Управление данными",
+      "export": "Экспорт данных",
+      "import": "Импорт данных",
+      "exportSuccess": "Данные успешно экспортированы",
+      "importSuccess": "Данные успешно импортированы",
+      "importError": "Ошибка при импорте данных",
+      "invalidFile": "Неверный формат файла"
+    }
+  },
+  "menu": {
+    "home": "Главная",
+    "projects": "Проекты",
+    "tasks": "Задачи",
+    "archive": "Архив",
+    "settings": "Настройки"
+  },
+  "home": {
+    "title": "Время действовать!",
+    "tasksSummary": "У тебя {overdue} просроченных задач и {inProgress} в работе. Давай разберёмся!",
+    "viewTasks": "Посмотреть задачи",
+    "overview": "Обзор",
+    "metrics": {
+      "totalTasks": "Всего задач",
+      "inProgress": "Из них в работе: {count}",
+      "completed": "Завершено",
+      "progress": "Прогресс: {percentage}%",
+      "overdue": "Просроченные",
+      "needsAttention": "Требуют внимания",
+      "activeProjects": "Активные проекты",
+      "withActiveTasks": "С задачами в работе"
+    },
+    "upcomingTasks": "Ближайшие задачи",
+    "status": "Статус",
+    "statusInProgress": "В работе",
+    "statusCompleted": "Завершено",
+    "deadline": "Дедлайн",
+    "deadlineOverdue": "(Просрочено!)",
+    "deadlineApproaching": "(Скоро!)",
+    "noDeadline": "Дедлайн: Не установлен",
+    "priority": "Приоритет",
+    "addNewTask": "Добавить новую задачу",
+    "recentlyCompleted": "Недавно завершённые",
+    "noCompletedTasks": "Пока нет завершённых задач"
+  },
+  "projects": {
+    "title": "Проекты",
+    "newProject": "Новый проект",
+    "projectName": "Название проекта",
+    "addProject": "Добавить проект",
+    "noProjects": "Нет проектов",
+    "viewTasks": "Просмотр задач",
+    "edit": "Редактировать",
+    "delete": "Удалить",
+    "editModal": {
+      "title": "Редактировать проект",
+      "save": "Сохранить",
+      "cancel": "Отмена"
+    },
+    "deleteModal": {
+      "title": "Удалить проект",
+      "content": "Вы уверены, что хотите удалить этот проект? Все связанные задачи также будут удалены.",
+      "confirm": "Удалить",
+      "cancel": "Отмена"
+    },
+    "notifications": {
+      "created": "Проект создан",
+      "updated": "Проект обновлен",
+      "deleted": "Проект удален"
+    }
+  },
+  "tasks": {
+    "title": "Задачи",
+    "newTask": "Новая задача",
+    "taskTitle": "Название задачи",
+    "taskName": "Название задачи",
+    "enterTaskName": "Введите название задачи",
+    "tags": "Метки (через запятую)",
+    "enterTags": "Введите метки (например, работа, срочно)",
+    "tagColors": "Цвета меток",
+    "priority": "Приоритет",
+    "selectPriority": "Выберите приоритет",
+    "addTask": "Добавить задачу",
+    "noTasks": "Нет задач",
+    "complete": "Завершить",
+    "uncomplete": "Отменить выполнение",
+    "markComplete": "Отметить как выполненную",
+    "markUncomplete": "Отметить как невыполненную",
+    "edit": "Редактировать",
+    "delete": "Удалить",
+    "archive": "Архивировать",
+    "noProject": "Без проекта",
+    "project": "Проект",
+    "selectProject": "Выберите проект",
+    "deadline": "Дедлайн",
+    "selectDeadline": "Выберите дедлайн",
+    "deadlineApproaching": "(Скоро дедлайн!)",
+    "deadlineOverdue": "(Дедлайн просрочен!)",
+    "status": "Статус",
+    "completed": "Завершено",
+    "inProgress": "В работе",
+    "notSet": "Не задано",
+    "search": "Поиск",
+    "searchByTitle": "Поиск по названию",
+    "filterByStatus": "Фильтр по статусу",
+    "filterByPriority": "Фильтр по приоритету",
+    "filterByTags": "Фильтр по меткам",
+    "sort": "Сортировка",
+    "sortBy": "Сортировать по",
+    "tag": "Метка",
+    "editModal": {
+      "title": "Редактировать задачу",
+      "save": "Сохранить",
+      "cancel": "Отмена"
+    },
+    "deleteModal": {
+      "title": "Удалить задачу",
+      "content": "Вы уверены, что хотите удалить эту задачу?",
+      "confirm": "Удалить",
+      "cancel": "Отмена"
+    },
+    "priorities": {
+      "low": "Низкий",
+      "medium": "Средний",
+      "high": "Высокий"
+    },
+    "statuses": {
+      "all": "Все статусы",
+      "completed": "Завершённые",
+      "inProgress": "В работе"
+    },
+    "sorting": {
+      "createdAsc": "Дата создания (сначала старые)",
+      "createdDesc": "Дата создания (сначала новые)",
+      "deadlineAsc": "Дедлайн (сначала ранние)",
+      "deadlineDesc": "Дедлайн (сначала поздние)",
+      "priorityAsc": "Приоритет (по возрастанию)",
+      "priorityDesc": "Приоритет (по убыванию)",
+      "titleAsc": "Название (А-Я)",
+      "titleDesc": "Название (Я-А)"
+    },
+    "notifications": {
+      "created": "Задача создана",
+      "updated": "Задача обновлена",
+      "deleted": "Задача удалена",
+      "statusChanged": "Статус задачи изменён",
+      "archived": "Задача архивирована",
+      "deadlineApproaching": "Приближается дедлайн задачи \"{title}\" ({deadline})",
+      "deadlineOverdue": "Задача \"{title}\" просрочена ({deadline})",
+      "restored": "Задача \"{title}\" была восстановлена"
+    },
+    "filters": {
+      "all": "Все",
+      "priority": {
+        "all": "Все приоритеты",
+        "low": "Низкий",
+        "medium": "Средний",
+        "high": "Высокий"
+      },
+      "tags": {
+        "all": "Все метки",
+        "noTags": "Без меток"
+      }
+    }
+  },
+  "archive": {
+    "title": "Архив",
+    "noTasks": "Нет архивированных задач",
+    "restore": "Восстановить",
+    "delete": "Удалить навсегда"
+  },
+  "notifications": {
+    "success": "Успешно",
+    "error": "Ошибка",
+    "warning": "Предупреждение",
+    "info": "Информация"
+  }
+}

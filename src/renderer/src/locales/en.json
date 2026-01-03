@@ -1,0 +1,205 @@
+{
+  "settings": {
+    "title": "Settings",
+    "theme": {
+      "title": "Application Theme",
+      "darkMode": "Dark Mode"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "enableDeadlines": "Enable deadline notifications"
+    },
+    "language": {
+      "title": "Language",
+      "select": "Select language"
+    },
+    "dataClear": {
+      "title": "Clear Data",
+      "button": "Clear application data",
+      "warning": "This action will delete all projects and tasks. Are you sure you want to continue?",
+      "modal": {
+        "title": "Confirm data clearing",
+        "content": "Are you sure you want to delete all projects and tasks? This action cannot be undone.",
+        "confirm": "Clear",
+        "cancel": "Cancel"
+      },
+      "success": "Application data cleared successfully"
+    },
+    "dataManagement": {
+      "title": "Data Management",
+      "export": "Export Data",
+      "import": "Import Data",
+      "exportSuccess": "Data exported successfully",
+      "importSuccess": "Data imported successfully",
+      "importError": "Error importing data",
+      "invalidFile": "Invalid file format"
+    }
+  },
+  "menu": {
+    "home": "Home",
+    "projects": "Projects",
+    "tasks": "Tasks",
+    "archive": "Archive",
+    "settings": "Settings"
+  },
+  "home": {
+    "title": "Time to act!",
+    "tasksSummary": "You have {overdue} overdue tasks and {inProgress} in progress. Let's handle them!",
+    "viewTasks": "View tasks",
+    "overview": "Overview",
+    "metrics": {
+      "totalTasks": "Total Tasks",
+      "inProgress": "In progress: {count}",
+      "completed": "Completed",
+      "progress": "Progress: {percentage}%",
+      "overdue": "Overdue",
+      "needsAttention": "Needs attention",
+      "activeProjects": "Active Projects",
+      "withActiveTasks": "With active tasks"
+    },
+    "upcomingTasks": "Upcoming Tasks",
+    "status": "Status",
+    "statusInProgress": "In Progress",
+    "statusCompleted": "Completed",
+    "deadline": "Deadline",
+    "deadlineOverdue": "(Overdue!)",
+    "deadlineApproaching": "(Soon!)",
+    "noDeadline": "Deadline: Not set",
+    "priority": "Priority",
+    "addNewTask": "Add new task",
+    "recentlyCompleted": "Recently Completed",
+    "noCompletedTasks": "No completed tasks yet"
+  },
+  "projects": {
+    "title": "Projects",
+    "newProject": "New Project",
+    "projectName": "Project name",
+    "addProject": "Add project",
+    "noProjects": "No projects",
+    "viewTasks": "View tasks",
+    "edit": "Edit",
+    "delete": "Delete",
+    "editModal": {
+      "title": "Edit project",
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "deleteModal": {
+      "title": "Delete project",
+      "content": "Are you sure you want to delete this project? All related tasks will also be deleted.",
+      "confirm": "Delete",
+      "cancel": "Cancel"
+    },
+    "notifications": {
+      "created": "Project created",
+      "updated": "Project updated",
+      "deleted": "Project deleted"
+    }
+  },
+  "tasks": {
+    "title": "Tasks",
+    "newTask": "New Task",
+    "taskTitle": "Task title",
+    "taskName": "Task name",
+    "enterTaskName": "Enter task name",
+    "tags": "Tags (comma-separated)",
+    "enterTags": "Enter tags (e.g., work, urgent)",
+    "tagColors": "Tag colors",
+    "priority": "Priority",
+    "selectPriority": "Select priority",
+    "addTask": "Add task",
+    "noTasks": "No tasks",
+    "complete": "Complete",
+    "uncomplete": "Uncomplete",
+    "markComplete": "Mark as complete",
+    "markUncomplete": "Mark as incomplete",
+    "edit": "Edit",
+    "delete": "Delete",
+    "archive": "Archive",
+    "noProject": "No project",
+    "project": "Project",
+    "selectProject": "Select project",
+    "deadline": "Deadline",
+    "selectDeadline": "Select deadline",
+    "deadlineApproaching": "(Deadline approaching!)",
+    "deadlineOverdue": "(Deadline overdue!)",
+    "status": "Status",
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "notSet": "Not set",
+    "search": "Search",
+    "searchByTitle": "Search by title",
+    "filterByStatus": "Filter by status",
+    "filterByPriority": "Filter by priority",
+    "filterByTags": "Filter by tags",
+    "sort": "Sort",
+    "sortBy": "Sort by",
+    "tag": "Tag",
+    "editModal": {
+      "title": "Edit task",
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "deleteModal": {
+      "title": "Delete task",
+      "content": "Are you sure you want to delete this task?",
+      "confirm": "Delete",
+      "cancel": "Cancel"
+    },
+    "priorities": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "statuses": {
+      "all": "All statuses",
+      "completed": "Completed",
+      "inProgress": "In Progress"
+    },
+    "sorting": {
+      "createdAsc": "Creation date (oldest first)",
+      "createdDesc": "Creation date (newest first)",
+      "deadlineAsc": "Deadline (earliest first)",
+      "deadlineDesc": "Deadline (latest first)",
+      "priorityAsc": "Priority (low to high)",
+      "priorityDesc": "Priority (high to low)",
+      "titleAsc": "Title (A-Z)",
+      "titleDesc": "Title (Z-A)"
+    },
+    "notifications": {
+      "created": "Task created",
+      "updated": "Task updated",
+      "deleted": "Task deleted",
+      "statusChanged": "Task status changed",
+      "archived": "Task archived",
+      "deadlineApproaching": "Task \"{title}\" deadline is approaching ({deadline})",
+      "deadlineOverdue": "Task \"{title}\" is overdue ({deadline})",
+      "restored": "Task \"{title}\" has been restored"
+    },
+    "filters": {
+      "all": "All",
+      "priority": {
+        "all": "All priorities",
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High"
+      },
+      "tags": {
+        "all": "All tags",
+        "noTags": "No tags"
+      }
+    }
+  },
+  "archive": {
+    "title": "Archive",
+    "noTasks": "No archived tasks",
+    "restore": "Restore",
+    "delete": "Delete permanently"
+  },
+  "notifications": {
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Information"
+  }
+}
